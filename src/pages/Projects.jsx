@@ -8,6 +8,28 @@ const Projects = () => {
 
   const projects = [
     {
+      id: 10,
+      title: 'SBL AI Report',
+      year: '2026',
+      type: 'Company Project',
+      status: 'ongoing',
+      description:
+        'AI-powered prompt-to-report tool for the SBL ERP. Users ask in plain English and the app generates a guarded read-only SQL report with KPI cards, charts, sortable tables and Excel export. Includes a home dashboard with alerts, report explain/refine, saved reports and a learning library, with a multi-provider AI fallback chain (Gemini, OpenRouter, Claude, Ollama).',
+      technologies: ['React', 'Vite', 'Node.js', 'Express.js', 'MySQL', 'Gemini AI', 'Recharts', 'JWT'],
+      image: '🤖',
+    },
+    {
+      id: 11,
+      title: 'SBL Chat Application',
+      year: '2026',
+      type: 'Company Project',
+      status: 'ongoing',
+      description:
+        'In-house real-time communication platform for ~1,000 employees with 1:1 and group chat, file sharing, reactions, bots, scheduled meetings, audio/video call flows, HRMS-based identity, department/role-based access, multi-device sessions, audit logs and admin storage-quota controls.',
+      technologies: ['React', 'Node.js', 'Express.js', 'Socket.IO', 'PostgreSQL', 'Prisma', 'Bootstrap', 'JWT'],
+      image: '💬',
+    },
+    {
       id: 1,
       title: 'ERP System Development',
       year: '2024',
@@ -23,7 +45,7 @@ const Projects = () => {
       title: 'Analytics Dashboard',
       year: '2024',
       type: 'Company Project',
-      status: 'ongoing',
+      status: 'completed',
       description:
         'Real-time business intelligence dashboard with interactive charts and visual reports for operational and sales analysis.',
       technologies: ['Angular', 'TypeScript', 'PHP', 'REST API'],
@@ -130,7 +152,7 @@ const Projects = () => {
 
         <div className="projects-stats">
           <div className="stat-badge sf-scale" style={{ transitionDelay: '0.25s' }}>
-            <h3>8+</h3>
+            <h3>10+</h3>
             <p>Total Projects</p>
           </div>
           <div className="stat-badge sf-scale" style={{ transitionDelay: '0.5s' }}>

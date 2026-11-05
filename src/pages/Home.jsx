@@ -87,7 +87,7 @@ const Home = () => {
 
               <div className="quick-stats">
                 <div className="stat">
-                  <h3>8+</h3>
+                  <h3>10+</h3>
                   <p>Projects</p>
                 </div>
                 <div className="stat">
